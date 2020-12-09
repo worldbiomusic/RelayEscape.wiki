@@ -9,8 +9,8 @@
 - [Rank System][Rank System]
 - [Command][Command]
 - [Picture][Picture]
+- [MiniGame][MiniGame]
 - [Others][Others]
-
 
 
 
@@ -25,4 +25,5 @@
 [Rank System]: https://github.com/worldbiomusic/RelayEscape/wiki/Rank-System
 [Command]: https://github.com/worldbiomusic/RelayEscape/wiki/Command
 [Picture]: https://github.com/worldbiomusic/RelayEscape/wiki/Picture
+[MiniGame]: https://github.com/worldbiomusic/RelayEscape/wiki/MiniGame
 [Others]: https://github.com/worldbiomusic/RelayEscape/wiki/Others
