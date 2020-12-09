@@ -1,28 +1,19 @@
 # Description
-- Each RelayTime has two Roles about MAKER, CHALLENGERs
+- Each RelayTime has two Roles for MAKER, CHALLENGERs
+- Role is used for check conditions
 -----
 # Role List
 ## `Waiter`
-> - start: when someone becomes a maker with breaking room core
-> - end: after WaitingTime time
-> - content: maker and challenger can prepare for next Time
+> - wait for room making or can enjoy other rooms
 
 ## `Maker`
-> - start: after WaitingTime
-> - end: after MakingTime time or maker end up making room or maker quit the server
-> - content: maker can make room and challengers can enjoy other rooms
+> - should make the room
 
 ## `Tester`
-> - start: after MakingTime
-> - end: after success for testing or fail for testing or maker quit the server
-> - content: maker should clear own room for certainty and challengers can enjoy other rooms
+> - should pass the room
 
 ## `Challenger`
-> - start: after ChallengingTime(previous) or after TestingTime
-> - end: after someone break the core
-> - content: challengers try to find the core
+> - try to pass the room
 
 ## `Viewer`
-> - start: after ChallengingTime(previous) or after TestingTime
-> - end: after someone break the core
-> - content: challengers try to find the core
+> - jus watch challengers playing own room (room maker cannot challenge own room)
