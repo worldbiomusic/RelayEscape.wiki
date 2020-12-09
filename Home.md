@@ -1,3 +1,6 @@
-# Welcome to the RelayEscape wiki!
+# RelayEscape WIKI
 
-그냥 깃허브 블로그에다가 서버 위키 만들기!
+## Basic info  
+- Minecraft MiniGame Server: Challenger players have to escape the room made by Maker player
+- version: 1.12.2
+- discord:  
