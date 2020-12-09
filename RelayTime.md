@@ -12,7 +12,7 @@
 ## `MakingTime`
 > - start: after WaitingTime
 > - end: after MakingTime time or maker end up making room or maker quit the server
-> - Maker(`Maker`): make room
+> - Maker(`Maker`): make room(should put core block)
 > - Challenger(`Waiter`): enjoy other rooms
 
 ## `TestingTime`
