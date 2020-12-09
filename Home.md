@@ -6,4 +6,4 @@
 
 [Home]: https://github.com/worldbiomusic/RelayEscape/wiki
 [Server Info]: https://github.com/worldbiomusic/RelayEscape/wiki/Server-Info
-[System]: https://github.com/worldbiomusic/RelayEscape/wiki/Server-System
+[System]: https://github.com/worldbiomusic/RelayEscape/wiki/System
