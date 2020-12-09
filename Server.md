@@ -1,21 +1,24 @@
 # Link List
+- [Server Info][Server Info]
 - [Terms][Terms]
-- [Server][Server]
+- [System][System]
 - [RelayTime][RelayTime]
 - [Role][Role]
-- [Room][4]
-- [Token][5]
-- [Rank System][6]
-- [Others][7]
+- [Room][Room]
+- [Token][Token]
+- [Rank System][Rank System]
+- [Others][Others]
 
 
 
 
+
+[Server Info]: https://github.com/worldbiomusic/RelayEscape/wiki/Server-Info
 [Terms]: https://github.com/worldbiomusic/RelayEscape/wiki/Terms
-[Server]: https://github.com/worldbiomusic/RelayEscape/wiki/Server
+[System]: https://github.com/worldbiomusic/RelayEscape/wiki/System
 [RelayTime]: https://github.com/worldbiomusic/RelayEscape/wiki/RelayTime
 [Role]: https://github.com/worldbiomusic/RelayEscape/wiki/Role
-[4]: 
-[5]: 
-[6]: 
-[7]: 
+[Room]: https://github.com/worldbiomusic/RelayEscape/wiki/Room
+[Token]: https://github.com/worldbiomusic/RelayEscape/wiki/Token
+[Rank System]: https://github.com/worldbiomusic/RelayEscape/wiki/Rank-System
+[Others]: https://github.com/worldbiomusic/RelayEscape/wiki/Others
