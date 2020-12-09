@@ -1,6 +1,6 @@
 # Description
 - The server has Time Cycle which manages player's everything  
-- Sequence: `WaitingTime -> MakingTime -> TestingTime -> ChallengingTime  -> WaitingTime` (cycle)
+- Sequence: `WaitingTime -> MakingTime -> TestingTime -> ChallengingTime  -> WaitingTime -> ...` (cycle)
 -----
 # RelayTime List
 ## `WaitingTime`
