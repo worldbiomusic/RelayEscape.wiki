@@ -17,9 +17,9 @@
 
 
 
-[1]: 
-[2]: 
-[3]: 
+[1]: https://github.com/worldbiomusic/RelayEscape/wiki/Server
+[2]: https://github.com/worldbiomusic/RelayEscape/wiki/RelayTime
+[3]: https://github.com/worldbiomusic/RelayEscape/wiki/Role
 [4]: 
 [5]: 
 [6]: 
