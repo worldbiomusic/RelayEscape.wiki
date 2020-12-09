@@ -4,9 +4,9 @@
 - discord:  
 
 # WIKI List
-- [Home][1]
-- [Server Info][2]
-- [System][3]
+- 1.[Home][1]
+- 2.[Server Info][2]
+- 3.[System][3]
 
 
 [1]: https://github.com/worldbiomusic/RelayEscape/wiki
