@@ -7,6 +7,8 @@
 - [Room][Room]
 - [Token][Token]
 - [Rank System][Rank System]
+- [Command][Command]
+- [Picture][Picture]
 - [Others][Others]
 
 
@@ -21,4 +23,6 @@
 [Room]: https://github.com/worldbiomusic/RelayEscape/wiki/Room
 [Token]: https://github.com/worldbiomusic/RelayEscape/wiki/Token
 [Rank System]: https://github.com/worldbiomusic/RelayEscape/wiki/Rank-System
+[Command]: https://github.com/worldbiomusic/RelayEscape/wiki/Command
+[Picture]: https://github.com/worldbiomusic/RelayEscape/wiki/Picture
 [Others]: https://github.com/worldbiomusic/RelayEscape/wiki/Others
