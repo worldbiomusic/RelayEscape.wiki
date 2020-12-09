@@ -5,7 +5,7 @@
 - Report bug to [here](https://github.com/worldbiomusic/RelayEscape/issues)
 ---------------------------------
 # Link List
-- [Server][1]
+- [Server][s]
 - [RelayTime][2]
 - [Role][3]
 - [Room][4]
@@ -17,7 +17,7 @@
 
 
 
-[1]: https://github.com/worldbiomusic/RelayEscape/wiki/Server
+[s]: https://github.com/worldbiomusic/RelayEscape/wiki/Server
 [2]: https://github.com/worldbiomusic/RelayEscape/wiki/RelayTime
 [3]: https://github.com/worldbiomusic/RelayEscape/wiki/Role
 [4]: 
