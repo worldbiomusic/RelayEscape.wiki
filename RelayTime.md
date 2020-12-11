@@ -1,3 +1,4 @@
+# `English`
 # Description
 - The server has Time Cycle which manages player's everything  
 - Sequence: `WaitingTime -> MakingTime -> TestingTime -> ChallengingTime  -> WaitingTime -> ...` (cycle)
@@ -26,5 +27,35 @@
 > - end: after someone break the core
 > - Maker(`Viewer`): just watch
 > - Challenger(`Challenger`): try to find the core
+---------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+# `Korean`
+# 설명
+- 이 서버는 유저의 모든걸 관리하는 시간사이클 가지고 있습니다
+- 순서: `WaitingTime -> MakingTime -> TestingTime -> ChallengingTime  -> WaitingTime -> ...` (cycle)
+-----
+# RelayTime List
+## `WaitingTime`
+> - 시작: 누군가 core를 부셔서 maker가 됬을 때
+> - 끝: WaitingTime 후에
+> - Maker(`Waiter`): 다음 시간 준비
+> - Challenger(`Waiter`): 다음 시간 준비
 
+## `MakingTime`
+> - 시작: WaitingTime 후에
+> - 끝: MakingTime 후에 or maker가 룸 다 만들었을 때 or maker 가 서버를 나갔을 때
+> - Maker(`Maker`): 룸을 만듬(코어 놓아야 함)
+> - Challenger(`Waiter`): 다른 룸 즐기기
 
+## `TestingTime`
+> - 시작: MakingTime 후에
+> - 끝: success 성공 or 실패 or maker 가 서버를 나갔을 때
+> - Maker(`Tester`): 확실성을 위해서 테스트를 성송해야 함
+> - Challenger(`Waiter`): 다른 룸 즐기기
+
+## `ChallengingTime`
+> - 시작: ChallengingTime(previous) 후에 or TestingTime 후에
+> - 끝: 누군가 코어를 부쉈을때
+> - Maker(`Viewer`): 관전
+> - Challenger(`Challenger`): 코어를 찾기
