@@ -13,7 +13,7 @@
 - [MiniGame][MiniGame]
 - [Chat][Chat]
 - [Shop][Shop]
-
+- [MakingItem][MakingItem]
 
 
 
@@ -35,4 +35,5 @@
 [MiniGame]: https://github.com/worldbiomusic/RelayEscape/wiki/MiniGame
 [Chat]: https://github.com/worldbiomusic/RelayEscape/wiki/Chat
 [Shop]: https://github.com/worldbiomusic/RelayEscape/wiki/Shop
+[MakingItem]: https://github.com/worldbiomusic/RelayEscape/wiki/MakingItem
 [Others]: https://github.com/worldbiomusic/RelayEscape/wiki/Others
