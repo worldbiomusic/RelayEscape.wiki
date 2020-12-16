@@ -12,6 +12,11 @@
 - [Picture][Picture]
 - [MiniGame][MiniGame]
 - [Chat][Chat]
+- [Shop][Shop]
+
+
+
+
 - [Others][Others]
 
 
@@ -29,4 +34,5 @@
 [Picture]: https://github.com/worldbiomusic/RelayEscape/wiki/Picture
 [MiniGame]: https://github.com/worldbiomusic/RelayEscape/wiki/MiniGame
 [Chat]: https://github.com/worldbiomusic/RelayEscape/wiki/Chat
+[Shop]: https://github.com/worldbiomusic/RelayEscape/wiki/Shop
 [Others]: https://github.com/worldbiomusic/RelayEscape/wiki/Others
