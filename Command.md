@@ -1,28 +1,22 @@
 # `English`
 # Description
--This page describes the commands that can be used on the server.
+- This page describes the commands that can be used on the server.
 ---------
 # Command list
 `everything starts with /re`
-> - `/re room empty`
-> - `/re room load <roomTitle>`
+> - `/re room empty`: make the room empty if have ROOM_MANAGER goods
+> - `/re room load <roomTitle>`: load the <roomTitle> room in the room if have ROOM_MANAGER goods
+> - `/re room finish`: end MakingTime and start TestingTime
 
 ---------
 ---------
 ---------
-
-
-
-
-
-
-
 # `Korean`
 # 설명
 - 서버에서 쓸 수 있는 명령어를 설명하는 페이지입니다
 ---------
 # 명령어 리스트
 `모두 /re 로 시작합니다`
-> - `/re room empty`
-> - `/re room load <roomTitle>`
-
+> - `/re room empty`: 만약 ROOM_MANAGER굿즈를 가지고 있다면 룸을 비어있게 만듭니다
+> - `/re room load <roomTitle>`: 만약 ROOM_MANAGER굿즈를 가지고 있다면 룸에 <roomTitle>룸을 로드합니다
+> - `/re room finish`: MakingTime을 끝내고 TestingTime을 시작합니다
