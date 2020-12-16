@@ -2,9 +2,9 @@
 # Description
 This page is for server terms
 ------
-- core: block you have to break at ChallengingTime
-- maker: maker (not Role)
-- challenger: not maker (not Role)
+- core: block challengers have to break during ChallengingTime
+- maker: server maker (Variable that literally manages 'producer' or 'builder' regardless of role)
+- challenger: not maker in the server (not Role)
 
 ---------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------
