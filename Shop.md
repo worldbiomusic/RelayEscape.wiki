@@ -8,7 +8,7 @@
 2: TOKEN `amount`  
 3: blank  
 
-# type of product sold
+# type of goods sold
 - [MAKING_BLOCK][MAKING_BLOCK]: block that can placed in MakingTime
 - [MAKING_TOOL][MAKING_TOOL]: tool that can be useful in MakingTime
 - [EVENT_BLOCK][EVENT_BLOCK]: block that can be placed and executed in MakingTime
