@@ -1,7 +1,10 @@
 # `English`
 # Description
 - There are 4 rooms with different uses
------
+
+# Size
+10 x 10 x 50 blocks
+
 # Room List
 ## `Main Room`
 > - MakingTime,  TestingTime and ChallengingTime use this room
@@ -23,7 +26,10 @@
 # `Korean`
 # 설명
 - 목적이 각 다른 4개의 룸
------
+
+# 사이즈
+10 x 10 x 50 블럭
+
 # Room List
 ## `Main Room`
 > - MakingTime,  TestingTime and ChallengingTime일때 사용한다
