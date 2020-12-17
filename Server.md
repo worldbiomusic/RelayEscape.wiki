@@ -13,7 +13,6 @@
 - [MiniGame][MiniGame]
 - [Chat][Chat]
 - [Shop][Shop]
-- [MakingItem][MakingItem]
 
 
 
