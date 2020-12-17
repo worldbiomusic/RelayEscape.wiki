@@ -28,12 +28,10 @@
 3: blank  
 
 # 판매되는 굿즈 종류
-- 메이킹 블록: MakingTime때 사용가능한 블럭
-- 메이킹 툴: MakingTime때 유용하게 사용가능한 도구
-- 이벤트 블럭: MakingTime에 설치할 수 있는 이벤트 블럭
-- 캐쉬 굿즈: 서버 룰 제한을 해제할 수 있는 것
-
-
+- making block: MakingTime때 사용가능한 블럭
+- making tool: MakingTime때 유용하게 사용가능한 도구
+- event block: MakingTime에 설치할 수 있는 이벤트 블럭
+- cash product: 서버 룰 제한을 해제할 수 있는 것
 
 
 
