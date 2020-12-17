@@ -9,9 +9,9 @@
 
 # ranking update
 only 1 highest score was scored (not duplicate)
-- [Solo-MiniGame]: highest score with your name
-- [Cooperative-MiniGame]: highest score with your team member names
-- [Battle-MiniGame]: no rank
+- Solo-MiniGame: highest score with your name
+- Cooperative-MiniGame: highest score with your team member names
+- Battle-MiniGame: no rank
 
 # reward
 rewards are paid based on the rank score quartile(ascending order)
@@ -43,9 +43,9 @@ if the minigame is interrupted due to any exceptional reasons, the game ends wit
 
 # 랭크 업데이트
 최고점수 1개만 기록됨(누적 안됨
-- [솔로 미니게임]: 자신의 이름으로 최고 점수
-- [협동 미니게임]: 협동한 인원구성의 이름으로 최고 점수
-- [배틀 미니게임]: 랭크 없음
+- 솔로 미니게임: 자신의 이름으로 최고 점수
+- 협동 미니게임: 협동한 인원구성의 이름으로 최고 점수
+- 배틀 미니게임: 랭크 없음
 
 # 보상
 랭크점수 4분위수(오름차순)를 기준으로 보상이 지급됨
