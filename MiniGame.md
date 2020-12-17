@@ -42,7 +42,7 @@ if the minigame is interrupted due to any exceptional reasons, the game ends wit
 - [배틀 미니게임][Battle-MiniGame]: 2명이서 서로 배틀할 수 있는 미니게임
 
 # 랭크 업데이트
-최고점수 1개만 기록됨(누적 안됨
+최고점수 1개만 기록됨(중복 안됨)
 - 솔로 미니게임: 자신의 이름으로 최고 점수
 - 협동 미니게임: 협동한 인원구성의 이름으로 최고 점수
 - 배틀 미니게임: 랭크 없음
