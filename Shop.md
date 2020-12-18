@@ -3,10 +3,10 @@
 - on the server, you can pay tokens and buy goods that can change each situation to your advantage
 
 # shop signboard composition
-0: [SHOP]  
-1: `goods name`  
-2: TOKEN `amount`  
-3: blank  
+[SHOP]  
+`goods name`  
+TOKEN `amount`  
+
 
 # type of goods sold
 - [MAKING_BLOCK][MAKING_BLOCK]: block that can placed in MakingTime
@@ -22,10 +22,10 @@
 - 서버에서 각 상황을 유리하게 바꿔줄 수 있는 굿즈를 토큰을 지불하고 구입할 수 있습니다
 
 # 상점 표지판 구성
-0: [SHOP]  
-1: `goods name`  
-2: TOKEN `amount`  
-3: blank  
+[SHOP]  
+`goods name`  
+TOKEN `amount`  
+
 
 # 판매되는 굿즈 종류
 - [MAKING_BLOCK][MAKING_BLOCK]: MakingTime때 사용가능한 블럭
