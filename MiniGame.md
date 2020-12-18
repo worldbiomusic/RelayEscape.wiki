@@ -25,10 +25,10 @@ rewards are paid based on the rank score quartile(ascending order)
 if the minigame is interrupted due to any exceptional reasons, the game ends with a reward with the current score
 
 # Sign
-> [MINIGAME]
-> `game title`
-> TOKEN `amount`
-> `game type`
+> [MINIGAME]  
+> `game title`  
+> TOKEN `amount`  
+> `game type`  
 ---------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------
@@ -59,10 +59,10 @@ if the minigame is interrupted due to any exceptional reasons, the game ends wit
 어떠한 예외상황으로 인해 미니게임이 끊기면 현재까지의 스코어를 기준으로 보상을 받고 게임이 끝나게 됩니다
 
 # 표지판
-> [MINIGAME]
-> `game title`
-> TOKEN `amount`
-> `game type`
+> [MINIGAME]  
+> `game title`  
+> TOKEN `amount`  
+> `game type`  
 
 
 
