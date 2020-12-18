@@ -21,10 +21,6 @@ rewards are paid based on the rank score quartile(ascending order)
 - 4th quartile (75%-100%): 4/2 times the admission fee
 - 1st place: 6/2 times the entrance fee token
 
-# game kinds
-- [FIND_THE_RED][FIND_THE_RED]: find and break the red flower 
-- [PAINTER][PAINTER]: unify into one block
-
 # exception handling
 if the minigame is interrupted due to any exceptional reasons, the game ends with a reward with the current score
 
@@ -54,10 +50,6 @@ if the minigame is interrupted due to any exceptional reasons, the game ends wit
 - 3분위수(50%~75%): 입장료 토큰의 3/2배
 - 4분위수(75%~100%): 입장료 토큰의 4/2배
 - 1등: 입장료 토큰의 6/2배
-
-# 종류
-- [FIND_THE_RED][FIND_THE_RED]: 빨간꽃 부수기
-- [PAINTER][PAINTER]: 하나의 블럭으로 통일하기
 
 # 예외상황 처리
 어떠한 예외상황으로 인해 미니게임이 끊기면 현재까지의 스코어를 기준으로 보상을 받고 게임이 끝나게 됩니다
