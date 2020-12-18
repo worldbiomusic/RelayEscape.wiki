@@ -1,4 +1,4 @@
-# WIKI List
+# WIKI
 1. [Server][Server]
 
 
