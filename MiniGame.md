@@ -76,8 +76,7 @@ if the minigame is interrupted due to any exceptional reasons, the game ends wit
 [Cooperative-MiniGame]: https://github.com/worldbiomusic/RelayEscape/wiki/Cooperative-MiniGame
 [Battle-MiniGame]: https://github.com/worldbiomusic/RelayEscape/wiki/Battle-MiniGame
 
-[FIND_THE_RED]: https://github.com/worldbiomusic/RelayEscape/wiki/FIND_THE_RED
-[PAINTER]: https://github.com/worldbiomusic/RelayEscape/wiki/PAINTER
+
 
 
 
