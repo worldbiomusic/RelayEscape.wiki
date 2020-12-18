@@ -7,8 +7,8 @@
 > - The first person to enter the minigame room gains room owner
 > - Master can play minigame together by accepting(ok) players waiting outside
 > - command
-> > - /re waitlist: print waiting list
-> > - /re [ok|kick] <playerName>: ok = accept, kick = kick teammate
+> > - /re minigame waitlist: print waiting list
+> > - /re minigame [ok|kick] <playerName>: ok = accept, kick = kick teammate
 > - If the accepted player is participating in another game, they cannot play together
 > The game statrs automatically after a certain period of time after the master enters the room
 
@@ -38,8 +38,8 @@
 > - 미니게임에 처음으로 들어온사람이 룸의 방장권한을 얻습니다
 > - 방장은 밖에서 대기중인 플레이어의 참가를 수락해 같이 미니게임을 플레이 할 수 있습니다
 > - 방장 명령어
-> > - /re waitlist: 밖에서 게임에 참여하기를 기다리는 플레이어 목록을 봅니다
-> > - /re [ok|kick] <playerName>: ok = 같이 플레이, kick=룸에 들어온 팀원을 내보냅니다
+> > - /re minigame waitlist: 밖에서 게임에 참여하기를 기다리는 플레이어 목록을 봅니다
+> > - /re minigame [ok|kick] <playerName>: ok = 같이 플레이, kick=룸에 들어온 팀원을 내보냅니다
 > - 수락한 플레이어가 다른 게임에 참가중이라면 같이 플레이 할 수 없습니다
 > - 방장이 방에 들어온 후 일정시간이 지나면 게임이 자동으로 시작됩니다
 
