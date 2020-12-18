@@ -28,3 +28,9 @@
 # 종류
 - [FIND_THE_RED][FIND_THE_RED]: 빨간꽃 부수기
 - [PAINTER][PAINTER]: 하나의 블럭으로 통일하기
+
+
+
+
+[FIND_THE_RED]: https://github.com/worldbiomusic/RelayEscape/wiki/FIND_THE_RED
+[PAINTER]: https://github.com/worldbiomusic/RelayEscape/wiki/PAINTER
