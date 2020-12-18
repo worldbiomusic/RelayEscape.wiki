@@ -2,18 +2,18 @@
 # Description
 - by paying tokens and playing the game within a given time, you can get rewards for each minigame ranking section
 
-# type
+# Type
 - [Solo-MiniGame][Solo-MiniGame]: a minigame that you can challenge yourself
 - [Cooperative-MiniGame][Cooperative-MiniGame]: a minigame that wo or more players can enjoy in cooperative
 - [Battle-MiniGame][Battle-MiniGame]: a minigame that two players can battle each other
 
-# ranking update
+# Ranking Update
 only 1 highest score was scored (not duplicate)
 - Solo-MiniGame: highest score with your name
 - Cooperative-MiniGame: highest score with your team member names
 - Battle-MiniGame: no rank
 
-# reward
+# Reward
 rewards are paid based on the rank score quartile(ascending order)
 - 1st quartile (0%~25%): 1/2 times the entrance fee token
 - 2nd quartile (25%-50%): 2/2 times the entrance fee token
@@ -21,10 +21,14 @@ rewards are paid based on the rank score quartile(ascending order)
 - 4th quartile (75%-100%): 4/2 times the admission fee
 - 1st place: 6/2 times the entrance fee token
 
-# exception handling
+# Exception Handling
 if the minigame is interrupted due to any exceptional reasons, the game ends with a reward with the current score
 
-
+# Sign
+> [MINIGAME]
+> `game title`
+> TOKEN `amount`
+> `game type`
 ---------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------
@@ -54,7 +58,11 @@ if the minigame is interrupted due to any exceptional reasons, the game ends wit
 # 예외상황 처리
 어떠한 예외상황으로 인해 미니게임이 끊기면 현재까지의 스코어를 기준으로 보상을 받고 게임이 끝나게 됩니다
 
-
+# 표지판
+> [MINIGAME]
+> `game title`
+> TOKEN `amount`
+> `game type`
 
 
 
