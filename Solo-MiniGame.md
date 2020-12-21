@@ -25,7 +25,7 @@
 # 랭크
 - 자신의 최고 점수로 1개만 기록됨
 
-# 종류
+# 게임 종류
 - [FIND_THE_RED][FIND_THE_RED]: 빨간꽃 부수기
 - [PAINTER][PAINTER]: 하나의 블럭으로 통일하기
 
