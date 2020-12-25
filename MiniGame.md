@@ -22,8 +22,8 @@ rewards are paid based on the rank score quartile(ascending order)
 - 1st place: 6/2 times the entrance fee token
 
 # Exception Handling
-- 자신의 의도, 실수로 발생한 예외는 보상을 받지 못하고 처리됩니다 (죽음, 서버 나기기)
-- 어쩔 수 없는 예외는 게임이 진행된 구간까지 정상적으로 처리되어 종료됩니다 (RelayTime의 변경)
+- Exceptions caused by one's intention or mistake are handle without reward (death, server quit)
+- Unavoidancable exceptions are handled normally until the game is played and receive reward(RelayTime changed)
 
 # Sign
 > [MINIGAME]  
