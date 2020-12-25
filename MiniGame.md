@@ -22,7 +22,8 @@ rewards are paid based on the rank score quartile(ascending order)
 - 1st place: 6/2 times the entrance fee token
 
 # Exception Handling
-if the minigame is interrupted due to any exceptional reasons, the game ends with a reward with the current score
+- 자신의 의도, 실수로 발생한 예외는 보상을 받지 못하고 처리됩니다 (죽음, 서버 나기기)
+- 어쩔 수 없는 예외는 게임이 진행된 구간까지 정상적으로 처리되어 종료됩니다 (RelayTime의 변경)
 
 # Sign
 > [MINIGAME]  
@@ -55,8 +56,9 @@ if the minigame is interrupted due to any exceptional reasons, the game ends wit
 - 4분위수(75%~100%): 입장료 토큰의 4/2배
 - 1등: 입장료 토큰의 6/2배
 
-# 예외상황 처리
-어떠한 예외상황으로 인해 미니게임이 끊기면 현재까지의 스코어를 기준으로 보상을 받고 게임이 끝나게 됩니다
+# Exception Handling
+- 자신의 의도, 실수로 발생한 예외는 보상을 받지 못하고 처리됩니다 (죽음, 서버 나기기)
+- 어쩔 수 없는 예외는 게임이 진행된 구간까지 정상적으로 처리되어 종료됩니다 (RelayTime의 변경)
 
 # 표지판
 > [MINIGAME]  
