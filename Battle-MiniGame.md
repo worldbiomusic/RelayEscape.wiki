@@ -14,7 +14,7 @@
 > - 1st place: 30% of SUM
 > - 2nd place: 20% of SUM
 > - 3rd place: 10% of SUM
-> - The rest (4th to last): SUM % (Total number of people)
+> - The rest (4th to last): SUM / (Total number of people)
 
 # Game Kinds
 
@@ -40,7 +40,7 @@
 > - 1등: SUM의 30%
 > - 2등: SUM의 20%
 > - 3등: SUM의 10%
-> - 나머지(4등~꼴등): SUM % (전체인원)
+> - 나머지(4등~꼴등): SUM / (전체인원)
 
 # 게임 종류
 
