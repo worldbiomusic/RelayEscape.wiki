@@ -14,7 +14,8 @@ only 1 highest score was scored (not duplicate)
 - Battle-MiniGame: no rank
 
 # Reward
-rewards are paid based on the rank score quartile(ascending order)
+Reward is determined by the competition of scores among users, not by absolute standard score
+Rewards are paid based on the rank score quartile(ascending order)
 - 1st quartile (0%~25%): 1/2 times the entrance fee token
 - 2nd quartile (25%-50%): 2/2 times the entrance fee token
 - 3rd quartile (50%~75%): 3/2 times the entrance fee token
@@ -49,7 +50,8 @@ rewards are paid based on the rank score quartile(ascending order)
 - 배틀 미니게임: 랭크 없음
 
 # 보상
-랭크점수 4분위수(오름차순)를 기준으로 보상이 지급됨
+절대적인 기준이 아닌 유저들간의 점수의 경쟁으로 보상이 결정됨  
+랭크점수 4분위수(오름차순)를 기준으로 보상이 지급됨  
 - 1분위수(0%~25%): 입장료 토큰의 1/2배
 - 2분위수(25%~50%): 입장료 토큰의 2/2배
 - 3분위수(50%~75%): 입장료 토큰의 3/2배
