@@ -4,6 +4,8 @@
 ---------
 # Command list
 `everything starts with /re`
+> - `/re tutorial: print tutorials
+> - `/re goods: print goods list
 > - `/re room empty`: make the room empty if have ROOM_MANAGER goods
 > - `/re room load <roomTitle>`: load the <roomTitle> room in the room if have ROOM_MANAGER goods
 > - `/re room title <roomTitle>`: set current room title (base: name + <number>)
@@ -19,6 +21,8 @@
 ---------
 # 명령어 리스트
 `모두 /re 로 시작합니다`
+> - `/re tutorial: 튜토리얼 출력
+> - `/re goods: 굿즈 리스트 출력
 > - `/re room empty`: 만약 ROOM_MANAGER굿즈를 가지고 있다면 룸을 비어있게 만듭니다
 > - `/re room load <roomTitle>`: 만약 ROOM_MANAGER굿즈를 가지고 있다면 룸에 <roomTitle>룸을 로드합니다
 > - `/re room title <roomTitle>`: MakingTime때 자신의 룸 제목을 결정합니다 (base: name + <number>)
