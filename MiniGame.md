@@ -22,6 +22,10 @@ Rewards are paid based on the rank score quartile(ascending order)
 - 4th quartile (75%-100%): 4/2 times the admission fee
 - 1st place: 6/2 times the entrance fee token
 
+# Penalty
+- You get a penalty when you leave the minigame during playing (penalty: token decrease fee x 2)
+
+
 # Exception Handling
 - Exceptions caused by one's intention or mistake are handle without reward (server quit)
 - Unavoidancable exceptions are handled normally until the game is played and receive reward(RelayTime changed)
@@ -57,6 +61,9 @@ Rewards are paid based on the rank score quartile(ascending order)
 - 3분위수(50%~75%): 입장료 토큰의 3/2배
 - 4분위수(75%~100%): 입장료 토큰의 4/2배
 - 1등: 입장료 토큰의 6/2배
+
+# 패널티
+- 자신의 의도로 플레이중인 미니게임을 나가면 패털티가 부여됩니다 (패널티: 입장료 x 2 토큰 감소)
 
 # Exception Handling
 - 자신의 의도, 실수로 발생한 예외는 보상을 받지 못하고 처리됩니다 (서버 나기기)
