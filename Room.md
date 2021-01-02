@@ -50,7 +50,7 @@
 
 
 
-[Main Room]: https://github.com/worldbiomusic/RelayEscape/wiki/Main_Room
+[Main Room]: https://github.com/worldbiomusic/RelayEscape/wiki/Main-Room
 
 
 
