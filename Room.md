@@ -6,7 +6,7 @@
 10 x 10 x 50 blocks
 
 # Room List
-## `Main Room`
+## `[Main Room][Main Room]`
 > - MakingTime,  TestingTime and ChallengingTime use this room
 > - earn token: O
 ## `Practice Room`
@@ -45,3 +45,15 @@
 ## `Fun Room`
 > - 몇가지 재밌는것들
 > - 토큰 얻기: X
+
+
+
+
+
+[Main Room]: https://github.com/worldbiomusic/RelayEscape/wiki/Main_Room
+
+
+
+
+
+
