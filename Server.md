@@ -13,7 +13,7 @@
 - [MiniGame][MiniGame]
 - [Chat][Chat]
 - [Shop][Shop]
-
+- [How to go Spawn][How to go Spawn]
 
 
 - [Others][Others]
@@ -34,4 +34,5 @@
 [MiniGame]: https://github.com/worldbiomusic/RelayEscape/wiki/MiniGame
 [Chat]: https://github.com/worldbiomusic/RelayEscape/wiki/Chat
 [Shop]: https://github.com/worldbiomusic/RelayEscape/wiki/Shop
+[How to go Spawn]: https://github.com/worldbiomusic/RelayEscape/wiki/Shop/How-to-go-Spawn
 [Others]: https://github.com/worldbiomusic/RelayEscape/wiki/Others
