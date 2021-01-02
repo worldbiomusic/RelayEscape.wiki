@@ -4,8 +4,7 @@
 - NPCs are created in order of ranking up to 1st, 2nd, 3rd on the stage in one corner of the map
 
 # stage update
-update when WaitingTime starts
-
+- per 5 min
 # criteria
 - token
 - having room count
@@ -26,7 +25,7 @@ pay once a week
 - 맵의 한 구석에 있는 스테이지에 1,2,3등까지 랭킹 순서대로 NPC가 생성됨
 
 # 스테이지 업데이트
-WaitingTime이 시작될때 업데이트 됨
+- 5문마다
 
 # 기준
 - 토큰
