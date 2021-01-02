@@ -2,11 +2,11 @@
 # Description
 - There are 4 rooms with different uses
 
-# Size
-10 x 10 x 50 blocks
+# Room Size
+15 x 30 x 15 blocks
 
 # Room List
-## `[Main Room][Main Room]`
+## [Main Room][Main Room]
 > - MakingTime,  TestingTime and ChallengingTime use this room
 > - earn token: O
 ## `Practice Room`
@@ -27,8 +27,8 @@
 # 설명
 - 목적이 각 다른 4개의 룸
 
-# 사이즈
-10 x 10 x 50 블럭
+# 룸 사이즈
+15 x 30 x 15 블럭
 
 # Room List
 ## `Main Room`
