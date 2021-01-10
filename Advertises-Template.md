@@ -31,15 +31,15 @@
 - Battle: many players can battle with each other
 
 ## Info
-Discord: [discord]
-IP: RelayEscape.fhx.kr
+- Discord: [discord][discord]
+- IP: RelayEscape.fhx.kr
 
 
 
 
 
 
-[discord][discord]: https://discord.gg/yRFHkPKqBX
+[discord]: https://discord.gg/yRFHkPKqBX
 
 
 
