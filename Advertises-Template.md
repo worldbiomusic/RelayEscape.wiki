@@ -12,13 +12,13 @@
 - Shop
 - Simple Map, System
 - Chat disabled
+- Discord has much info about the server
 
 ## Rules
 - Player can become a Maker if break the core(GlowStone) in the room
 - Player can earn Token by clearing room or play minigames
 - Player has to pass the test to save their own room
 - Rooms which player made and passed the test will be saved on the server data and start ChallengingTime
-- Discord has much info about the server
 
 ## RelayTime
 - Auto Cycle System
