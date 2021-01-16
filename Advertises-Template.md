@@ -31,7 +31,7 @@
 
 ## Info
 - Name: Relay Escape
-- IP: RelayEscape.fhx.kr
+- IP: RelayEscape.fxh.kr
 - Version: 1.12.2 - 1.16.*
 - Discord: [discord][discord]
 
