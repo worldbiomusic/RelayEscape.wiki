@@ -1,11 +1,12 @@
 # Relay Escape
-- Maker VS Challenger
+- Maker make room and Challenger try to break the core and become a Maker
 
 ## Images
 ![spawn](https://github.com/worldbiomusic/RelayEscape/blob/main/imgs/Spawn.png)
 
 ## Features
 - Maker vs Challenger
+- Auto System
 - MiniGames
 - Rank
 - Token
@@ -37,9 +38,4 @@
 
 
 
-
-
-
-
 [discord]: https://discord.gg/yRFHkPKqBX
-
