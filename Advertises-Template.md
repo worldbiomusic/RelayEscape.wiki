@@ -6,7 +6,7 @@
 
 # Features
 - Maker vs Challenger
-- Auto System
+- Creating Room
 - MiniGames
 - Rank
 - Token
@@ -36,6 +36,52 @@
 - Version: 1.12.2 - 1.16.*
 - Discord: [discord][discord]
 
+
+
+[discord]: https://discord.gg/yRFHkPKqBX
+
+
+
+---
+---
+---
+
+# 소개
+메이커가 만든 룸을 챌린저가 도전하는 서버입니다
+
+# 사진
+![spawn](https://github.com/worldbiomusic/RelayEscape/blob/main/imgs/Spawn.png)
+
+# 특징
+- Maker vs Challenger
+- 맵 창작
+- 미니게임
+- 랭크
+- 토큰(가상 돈)
+- 상점
+- 심플한 맵
+- 채팅 불가능
+- 디스코드에 있는 정보들
+
+# 규칙
+- 룸의 코어 (GlowStone)를 부 수면 플레이어가 메이커가 될 수 있습니다
+- 플레이어는 룸을 클리어하거나 미니 게임을 플레이하여 토큰을 얻을 수 있습니다
+- 플레이어는 자신의 룸을 서버에 저장하기 위해 만든 룸을 테스트를 통과해야합니다
+- 테스트를 통과 한 플레이어가 만든 룸은 서버 데이터에 저장되고 ChallengingTime이 시작됩니다.
+
+# RelayTime
+- 자동 사이클 시스템
+- 시간주기 : Waiting -> Making -> Testing -> Challenging -> Waiting...
+
+# 미니 게임
+- 솔로 : 1 인 만 플레이 가능
+- 협동 : 많은 플레이어가 서로 협력 할 수 있습니다
+- 배틀 : 많은 플레이어가 서로 배틀 할 수 있습니다
+
+# 정보
+- 이름 : Relay Escape
+- 버전 : 1.12.2-1.16.*
+- 디스코드: [discord][discord]
 
 
 [discord]: https://discord.gg/yRFHkPKqBX
