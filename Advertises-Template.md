@@ -16,7 +16,7 @@
 - Discord has much info about the server
 
 # Rules
-- Player can become a Maker if break the core(GlowStone) in the room
+- Player can become a Maker if RIGHT-CLICK the core(GlowStone) in the room
 - Player can earn Token by clearing room or play minigames
 - Player has to pass the test to save their own room
 - Rooms which player made and passed the test will be saved on the server data and start ChallengingTime
@@ -64,13 +64,13 @@
 - 디스코드에 있는 정보들
 
 # 규칙
-- 룸의 코어 (GlowStone)를 부 수면 플레이어가 메이커가 될 수 있습니다
+- 룸의 코어 (GlowStone)를 우클릭하면 플레이어가 메이커가 될 수 있습니다
 - 플레이어는 룸을 클리어하거나 미니 게임을 플레이하여 토큰을 얻을 수 있습니다
 - 플레이어는 자신의 룸을 서버에 저장하기 위해 만든 룸을 테스트를 통과해야합니다
 - 테스트를 통과 한 플레이어가 만든 룸은 서버 데이터에 저장되고 ChallengingTime이 시작됩니다.
 
 # RelayTime
-- 자동 사이클 시스템
+- 사이클 시스템
 - 시간주기 : Waiting -> Making -> Testing -> Challenging -> Waiting...
 
 # 미니 게임
