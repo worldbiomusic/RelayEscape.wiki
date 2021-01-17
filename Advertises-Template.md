@@ -38,7 +38,7 @@
 
 
 
-[discord]: https://discord.gg/yRFHkPKqBX
+[discord]: https://discord.gg/8f2nyYDgRV
 
 
 
@@ -84,4 +84,4 @@
 - 디스코드: [discord][discord]
 
 
-[discord]: https://discord.gg/yRFHkPKqBX
+[discord]: https://discord.gg/8f2nyYDgRV
