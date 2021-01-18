@@ -7,23 +7,24 @@
 # Features
 - Maker vs Challenger
 - Creating Room
+- Event Blocks
 - MiniGames
 - Rank
 - Token
 - Shop
 - Simple Map, System
 - Chat disabled
-- Discord has much info about the server
+- Wiki
 
 # Rules
-- Player can become a Maker if RIGHT-CLICK the core(GlowStone) in the room
-- Player can earn Token by clearing room or play minigames
-- Player has to pass the test to save their own room
-- Rooms which player made and passed the test will be saved on the server data and start ChallengingTime
+- Challenger can become a Maker if RIGHT-CLICK the core(GlowStone) in the room
+- Challenger can earn Token by clearing room or play minigames
+- Maker has to pass the test to save their own room
+- Rooms which Maker made and passed the test will be saved on the server data and start ChallengingTime
 
 # RelayTime
 - Auto Cycle System
-- Time Cycle: Waiting -> Making -> Testing -> Challenging -> Waiting...
+- Time Cycle: Waiting -> Making -> Testing -> Challenging -> Waiting...(cycle)
 
 # MiniGame
 - Solo: only 1 player can play
@@ -33,7 +34,7 @@
 # Info
 - Name: Relay Escape
 - IP: RelayEscape.fxh.kr
-- Version: 1.12.2 - 1.16.*
+- Version: 1.12.2 - 1.16.x
 - Discord: [discord][discord]
 
 
@@ -55,23 +56,24 @@
 # 특징
 - Maker vs Challenger
 - 맵 창작
+- 이벤트 블럭
 - 미니게임
 - 랭크
 - 토큰(가상 돈)
 - 상점
 - 심플한 맵
 - 채팅 불가능
-- 디스코드에 있는 정보들
+- 위키
 
 # 규칙
-- 룸의 코어 (GlowStone)를 우클릭하면 플레이어가 메이커가 될 수 있습니다
-- 플레이어는 룸을 클리어하거나 미니 게임을 플레이하여 토큰을 얻을 수 있습니다
-- 플레이어는 자신의 룸을 서버에 저장하기 위해 만든 룸을 테스트를 통과해야합니다
-- 테스트를 통과 한 플레이어가 만든 룸은 서버 데이터에 저장되고 ChallengingTime이 시작됩니다.
+- 룸의 코어 (발광석)를 우클릭하면 도전자가 메이커가 될 수 있습니다
+- 도전자는 룸을 클리어하거나 미니 게임을 플레이하여 토큰을 얻을 수 있습니다
+- 메이커는 자신의 룸을 서버에 저장하기 위해 만든 룸을 테스트를 통과해야합니다
+- 테스트를 통과 한 메이커가 만든 룸은 서버 데이터에 저장되고 ChallengingTime이 시작됩니다.
 
 # RelayTime
 - 사이클 시스템
-- 시간주기 : Waiting -> Making -> Testing -> Challenging -> Waiting...
+- 시간주기 : Waiting -> Making -> Testing -> Challenging -> Waiting...(사이클)
 
 # 미니 게임
 - 솔로 : 1 인 만 플레이 가능
@@ -80,7 +82,7 @@
 
 # 정보
 - 이름 : Relay Escape
-- 버전 : 1.12.2-1.16.*
+- 버전 : 1.12.2-1.16.x
 - 디스코드: [discord][discord]
 
 
