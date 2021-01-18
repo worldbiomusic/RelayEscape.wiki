@@ -8,7 +8,7 @@
 -----
 # RelayTime List
 ## [WaitingTime][WaitingTime]
-- Time when player can prepare
+- Time when waiter can prepare
 > - Maker(`Waiter`): prepare for next Time
 > - Challenger(`Waiter`): prepare for next Time
 
@@ -23,7 +23,7 @@
 > - Challenger(`Waiter`): enjoy other rooms
 
 ## [ChallengingTime][ChallengingTime]
-- Time when all challenger try to find the core
+- Time when challenger try to find the core
 > - Maker(`Viewer`): just watch
 > - Challenger(`Challenger`): try to find the core
 ---------------------------------------------------------------------------------------------------------------------
