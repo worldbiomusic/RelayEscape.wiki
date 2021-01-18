@@ -1,6 +1,6 @@
 # Link List
 - template: [template][template]
-- [Server Info][Server Info]
+- [Info][Info]
 - [Terms][Terms]
 - [System][System]
 - [RelayTime][RelayTime]
@@ -21,7 +21,7 @@
 
 
 [template]: https://github.com/worldbiomusic/RelayEscape/wiki/template
-[Server Info]: https://github.com/worldbiomusic/RelayEscape/wiki/Server-Info
+[Info]: https://github.com/worldbiomusic/RelayEscape/wiki/Server-Info
 [Terms]: https://github.com/worldbiomusic/RelayEscape/wiki/Terms
 [System]: https://github.com/worldbiomusic/RelayEscape/wiki/System
 [RelayTime]: https://github.com/worldbiomusic/RelayEscape/wiki/RelayTime
