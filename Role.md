@@ -12,11 +12,11 @@
 > - should make the room
 
 ## `Tester`
-> - survival
+> - adventure
 > - should pass the room
 
 ## `Challenger`
-> - survival
+> - adventure
 > - try to pass the room
 
 ## `Viewer`
@@ -44,9 +44,9 @@
 > - 룸 테스트를 통과해야 한다
 
 ## `Challenger`
-> - survival
+> - adventure
 > - 룸의 코어를 부수기 위해 시도해야 한다
 
 ## `Viewer`
-> - survival or spectator
-> - 관전(자신의 룸은 도전하지 못한다)
+> - adventure
+> - 관전(자신의 룸은 클리어하지 못한다)
