@@ -8,7 +8,7 @@
 -----
 # RelayTime List
 ## [WaitingTime][WaitingTime]
-- Time whew player can prepare
+- Time when player can prepare
 > - Maker(`Waiter`): prepare for next Time
 > - Challenger(`Waiter`): prepare for next Time
 
