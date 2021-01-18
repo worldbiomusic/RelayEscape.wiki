@@ -2,10 +2,10 @@
 # Description
 This page is for server terms
 ------
-- core: block challengers have to break during ChallengingTime
-- Maker: player who can create and test room
-- challenger: not maker in the server (not Role)
-- goods: products sold in the store
+- Core: block challengers have to break during ChallengingTime
+- Mker: player who can create and test room
+- Challenger: not maker in the server (not Role)
+- Goods: products sold in the store
 ---------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------
