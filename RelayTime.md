@@ -3,6 +3,8 @@
 - The server has Time Cycle which manages player's everything  
 - Sequence: `WaitingTime -> MakingTime -> TestingTime -> ChallengingTime  -> WaitingTime -> ...` (cycle)
 - At the beggining of each time, goods that math the role of the RelayTime are automatically add to inventory
+- Every RelayTime has its own life time, after the end of the life time, it automatically moves to the next RelayTime according to the cycle flow
+
 -----
 # RelayTime List
 ## [WaitingTime][WaitingTime]
@@ -36,6 +38,7 @@
 - 이 서버는 유저의 모든걸 관리하는 시간사이클 가지고 있습니다
 - 순서: `WaitingTime -> MakingTime -> TestingTime -> ChallengingTime  -> WaitingTime -> ...` (cycle)
 - 매 타임이 시작될 때마다 `해당 타임의 역할`에 맞는 굿즈가 자동으로 인벤토리에 지급됩니다
+- 모든 시간사이클은 각자의 수명시간을 가지고 있습니다. 수명시간이 다 한 후에는 사이클흐름에 맞게 다음 시간사이클로 자동으로 넘어갑니다
 -----
 # RelayTime List
 ## [WaitingTime][WaitingTime]
