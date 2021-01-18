@@ -4,7 +4,7 @@
 - Sequence: `WaitingTime -> MakingTime -> TestingTime -> ChallengingTime  -> WaitingTime -> ...` (cycle)
 -----
 # RelayTime List
-## `WaitingTime`
+## `[WaitingTime][WaitingTime]`
 > - start: when someone becomes a maker with breaking room core
 > - end: after WaitingTime time
 > - Maker(`Waiter`): prepare for next Time
@@ -59,3 +59,8 @@
 > - 끝: 누군가 코어를 부쉈을때
 > - Maker(`Viewer`): 관전
 > - Challenger(`Challenger`): 코어를 찾기
+
+
+
+
+[WaitingTime]: https://github.com/worldbiomusic/RelayEscape/wiki/WaitingTime
