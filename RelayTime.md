@@ -4,7 +4,7 @@
 - Sequence: `WaitingTime -> MakingTime -> TestingTime -> ChallengingTime  -> WaitingTime -> ...` (cycle)
 -----
 # RelayTime List
-## `[WaitingTime][WaitingTime]`
+## [WaitingTime][WaitingTime]
 > - start: when someone becomes a maker with breaking room core
 > - end: after WaitingTime time
 > - Maker(`Waiter`): prepare for next Time
