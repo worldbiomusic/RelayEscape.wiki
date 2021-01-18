@@ -38,6 +38,10 @@
 - 순서: `WaitingTime -> MakingTime -> TestingTime -> ChallengingTime  -> WaitingTime -> ...` (cycle)
 - 매 타임이 시작될 때마다 `해당 타임의 역할`에 맞는 굿즈가 자동으로 인벤토리에 지급됩니다
 - 모든 시간사이클은 각자의 수명시간을 가지고 있습니다. 수명시간이 다 한 후에는 사이클흐름에 맞게 다음 시간사이클로 자동으로 넘어갑니다
+
+# 릴레이타임 사이클 흐름
+![RelayTimeCycleFlow](https://github.com/worldbiomusic/RelayEscape/blob/main/imgs/RelayTimeCycleFlow.png)
+
 -----
 # RelayTime List
 ## [WaitingTime][WaitingTime]
