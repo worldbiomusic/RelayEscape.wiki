@@ -8,26 +8,22 @@
 -----
 # RelayTime List
 ## [WaitingTime][WaitingTime]
-> - start: when someone becomes a maker with breaking room core
-> - end: after WaitingTime time
+- Time whewn player can prepare
 > - Maker(`Waiter`): prepare for next Time
 > - Challenger(`Waiter`): prepare for next Time
 
 ## [MakingTime][MakingTime]
-> - start: after WaitingTime
-> - end: after MakingTime time or maker end up making room or maker quit the server
+- Time when maker can create room
 > - Maker(`Maker`): make room(should put core block)
 > - Challenger(`Waiter`): enjoy other rooms
 
 ## [TestingTime][TestingTime]
-> - start: after MakingTime
-> - end: after success for testing or fail for testing or maker quit the server
+- Time when tester try to pass the room test
 > - Maker(`Tester`): should clear own room for certainty
 > - Challenger(`Waiter`): enjoy other rooms
 
 ## [ChallengingTime][ChallengingTime]
-> - start: after ChallengingTime(previous) or after TestingTime
-> - end: after someone break the core
+- Time when all challenger try to find the core
 > - Maker(`Viewer`): just watch
 > - Challenger(`Challenger`): try to find the core
 ---------------------------------------------------------------------------------------------------------------------
@@ -42,22 +38,22 @@
 -----
 # RelayTime List
 ## [WaitingTime][WaitingTime]
-- ㅁㄴㅇ
+- 모든 플레이어가 준비를 하는 타임
 > - Maker(`Waiter`): 다음 시간 준비
 > - Challenger(`Waiter`): 다음 시간 준비
 
 ## [MakingTime][MakingTime]
-> - ㅁㄴㅇ
+- 메이커가 룸을 만드는 타임
 > - Maker(`Maker`): 룸을 만듬(코어 놓아야 함)
-> - Challenger(`Waiter`): 다른 룸 즐기기
+> - Challenger(`Waiter`): 서버 즐기기
 
 ## [TestingTime][TestingTime]
-
-> - Maker(`Tester`): 확실성을 위해서 테스트를 성송해야 함
-> - Challenger(`Waiter`): 다른 룸 즐기기
+- 테스터가 만든 룸을 테스트하는 타임
+> - Maker(`Tester`): 확실성을 위해서 테스트를 성공해야 함
+> - Challenger(`Waiter`): 서버 즐기기
 
 ## [ChallengingTime][ChallengingTime]
-
+- 도전자들이 도전하는 타임
 > - Maker(`Viewer`): 관전
 > - Challenger(`Challenger`): 코어를 찾기
 
