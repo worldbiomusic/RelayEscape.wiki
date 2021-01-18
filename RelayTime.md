@@ -5,6 +5,9 @@
 - At the beggining of each time, goods that math the role of the RelayTime are automatically add to inventory
 - Every RelayTime has its own life time, after the end of the life time, it automatically moves to the next RelayTime according to the cycle flow
 
+# RelayTime Cycle Flow
+![RelayTimeCycleFlow](https://github.com/worldbiomusic/RelayEscape/blob/main/imgs/RelayTimeCycleFlow.png)
+
 -----
 # RelayTime List
 ## [WaitingTime][WaitingTime]
