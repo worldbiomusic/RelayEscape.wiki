@@ -21,7 +21,7 @@
 
 
 [template]: https://github.com/worldbiomusic/RelayEscape/wiki/template
-[Info]: https://github.com/worldbiomusic/RelayEscape/wiki/Server-Info
+[Info]: https://github.com/worldbiomusic/RelayEscape/wiki/Info
 [Terms]: https://github.com/worldbiomusic/RelayEscape/wiki/Terms
 [System]: https://github.com/worldbiomusic/RelayEscape/wiki/System
 [RelayTime]: https://github.com/worldbiomusic/RelayEscape/wiki/RelayTime
