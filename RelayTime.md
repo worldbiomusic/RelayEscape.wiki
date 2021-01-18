@@ -10,19 +10,19 @@
 > - Maker(`Waiter`): prepare for next Time
 > - Challenger(`Waiter`): prepare for next Time
 
-## `MakingTime`
+## [MakingTime][MakingTime]
 > - start: after WaitingTime
 > - end: after MakingTime time or maker end up making room or maker quit the server
 > - Maker(`Maker`): make room(should put core block)
 > - Challenger(`Waiter`): enjoy other rooms
 
-## `TestingTime`
+## [TestingTime][TestingTime]
 > - start: after MakingTime
 > - end: after success for testing or fail for testing or maker quit the server
 > - Maker(`Tester`): should clear own room for certainty
 > - Challenger(`Waiter`): enjoy other rooms
 
-## `ChallengingTime`
+## [ChallengingTime][ChallengingTime]
 > - start: after ChallengingTime(previous) or after TestingTime
 > - end: after someone break the core
 > - Maker(`Viewer`): just watch
@@ -36,25 +36,25 @@
 - 순서: `WaitingTime -> MakingTime -> TestingTime -> ChallengingTime  -> WaitingTime -> ...` (cycle)
 -----
 # RelayTime List
-## `WaitingTime`
+## [WaitingTime][WaitingTime]
 > - 시작: 누군가 core를 부셔서 maker가 됬을 때
 > - 끝: WaitingTime 후에
 > - Maker(`Waiter`): 다음 시간 준비
 > - Challenger(`Waiter`): 다음 시간 준비
 
-## `MakingTime`
+## [MakingTime][MakingTime]
 > - 시작: WaitingTime 후에
 > - 끝: MakingTime 후에 or maker가 룸 다 만들었을 때 or maker 가 서버를 나갔을 때
 > - Maker(`Maker`): 룸을 만듬(코어 놓아야 함)
 > - Challenger(`Waiter`): 다른 룸 즐기기
 
-## `TestingTime`
+## [TestingTime][TestingTime]
 > - 시작: MakingTime 후에
 > - 끝: success 성공 or 실패 or maker 가 서버를 나갔을 때
 > - Maker(`Tester`): 확실성을 위해서 테스트를 성송해야 함
 > - Challenger(`Waiter`): 다른 룸 즐기기
 
-## `ChallengingTime`
+## [ChallengingTime][ChallengingTime]
 > - 시작: ChallengingTime(previous) 후에 or TestingTime 후에
 > - 끝: 누군가 코어를 부쉈을때
 > - Maker(`Viewer`): 관전
@@ -64,3 +64,6 @@
 
 
 [WaitingTime]: https://github.com/worldbiomusic/RelayEscape/wiki/WaitingTime
+[MakingTime]: https://github.com/worldbiomusic/RelayEscape/wiki/MakingTime
+[TestingTime]: https://github.com/worldbiomusic/RelayEscape/wiki/TestingTime
+[ChallengingTime]: https://github.com/worldbiomusic/RelayEscape/wiki/ChallengingTime
