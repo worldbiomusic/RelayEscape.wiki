@@ -7,6 +7,7 @@
 # Features
 - Maker vs Challenger
 - Creating Room
+- Making Tools
 - Event Blocks
 - MiniGames
 - Rank
@@ -56,6 +57,7 @@
 # 특징
 - Maker vs Challenger
 - 맵 창작
+- 메이킹 도구
 - 이벤트 블럭
 - 미니게임
 - 랭크
