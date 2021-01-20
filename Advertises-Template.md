@@ -28,6 +28,7 @@
 - Time Cycle: Waiting -> Making -> Testing -> Challenging -> Waiting...(cycle)
 
 # MiniGame
+- Only can play in Making, Testing RelayTime
 - Solo: only 1 player can play
 - Cooperative: many players can cooperate with each other
 - Battle: many players can battle with each other
@@ -78,9 +79,11 @@
 - 시간주기 : Waiting -> Making -> Testing -> Challenging -> Waiting...(사이클)
 
 # 미니 게임
+- 메이킹, 테스팅 타임에만 플레이 가능
 - 솔로 : 1 인 만 플레이 가능
 - 협동 : 많은 플레이어가 서로 협력 할 수 있습니다
 - 배틀 : 많은 플레이어가 서로 배틀 할 수 있습니다
+
 
 # 정보
 - 이름 : Relay Escape
